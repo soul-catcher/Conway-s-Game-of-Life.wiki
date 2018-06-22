@@ -4,5 +4,5 @@
 
 **Авторы проекта:**
 [Самсонов Дмитрий Викторович](https://github.com/SoulCatcher42),
-[Сус Кирилл Романович](https://github.com/kirill1sus),
-[Гольцев Дмитрий Сергеевич](https://github.com/Dmitriy1808).
+[Сус Кирилл Романович](https://github.com/kirill1sus) (отстранён от проекта 22.06.18),
+[Гольцев Дмитрий Сергеевич](https://github.com/Dmitriy1808) (отстранён от проекта 22.06.18).
